@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: #e8f5e9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.todo-container {
+    background-color: #fff;
+    width: 400px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border: 2px solid #388e3c;
+}
+
+.todo-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.date-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.date-btn {
+    padding: 5px 8px;
+    border: 2px solid #388e3c;
+    border-radius: 4px;
+    background-color: #c8e6c9;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    color: #2e7d32;
+}
+
+.date-btn:hover {
+    background-color: #a5d6a7;
+}
+
+.date-card {
+    background-color: #a5d6a7;
+    padding: 15px 20px;
+    border: 2px solid #388e3c;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    color: #2e7d32;
+}
+
+.progress-section {
+    text-align: center;
+}
+
+.progress-title {
+    font-size: 22px;
+    color: #c2185b;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.progress-bar-container {
+    width: 150px;
+    height: 20px;
+    border: 2px solid #388e3c;
+    background-color: #fff;
+    margin-bottom: 5px;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: #a5d6a7;
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+.progress-text {
+    font-size: 14px;
+    color: #c2185b;
+    font-weight: bold;
+}
+
+.task-input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#task-input {
+    flex: 1;
+    padding: 8px 12px;
+    border: 2px solid #388e3c;
+    border-radius: 4px;
+    font-size: 16px;
+    background-color: #f9fdf9;
+}
+
+#add-task-btn {
+    padding: 8px 15px;
+    background-color: #c2185b;
+    color: #fff;
+    border: 2px solid #880e4f;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#add-task-btn:hover {
+    background-color: #880e4f;
+}
+
+.tasks-title {
+    font-size: 20px;
+    color: #c2185b;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #c8e6c9;
+    padding: 10px 15px;
+    border: 2px solid #388e3c;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    font-size: 18px;
+    color: #2e7d32;
+}
+
+.task-checkbox {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #c2185b;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: #c2185b;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Modales */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.3);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: #fff;
+    padding: 20px;
+    border: 2px solid #388e3c;
+    border-radius: 8px;
+    text-align: center;
+    width: 300px;
+}
+
+.day-options-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 5px;
+    margin: 15px 0;
+}
+
+.month-options-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin: 15px 0;
+}
+
+.option-btn {
+    padding: 8px 5px;
+    border: 1px solid #388e3c;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #c8e6c9;
+}
+
+.option-btn.selected {
+    background-color: #388e3c;
+    color: white;
+}
+
+.confirm-btn {
+    padding: 8px 15px;
+    background-color: #388e3c;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
